@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Лицензии сторонних компонентов Ba Reader</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; background: #f5ede3; color: #30251d; }
+    body { margin: 0; }
+    main { box-sizing: border-box; max-width: 46rem; margin: 2rem auto; padding: clamp(1.25rem, 5vw, 3rem); background: #fffbf6; border: 1px solid #e8dacb; border-radius: 1.3rem; line-height: 1.62; }
+    h1, h2 { color: #663d2c; line-height: 1.2; text-wrap: balance; }
+    h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); margin: 0.3rem 0 0.65rem; }
+    h2 { font-size: 1.25rem; margin: 1.8rem 0 0.55rem; }
+    p { margin: 0.55rem 0 0.9rem; }
+    li + li { margin-top: 0.45rem; }
+    a { color: #365b46; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid #365b46; outline-offset: 3px; }
+    .edition { color: #5a4940; }
+    @media (max-width: 48rem) { main { margin: 0.75rem; } }
+    @media print { main { margin: 0; padding: 0; border: 0; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Лицензии сторонних компонентов Ba Reader</h1>
+      <p class="edition">Ba Reader 1.2.0 · Дата публикации <time datetime="2026-12-22">22 декабря 2026 года</time></p>
+      <p><a href="05-third-party-notices-EN-1.2.html" lang="en" hreflang="en">English</a></p>
+    </header>
+
+    <section>
+      <h2>Применимые лицензии</h2>
+      <p>Права на сторонние библиотеки, шрифты и ресурсы Ba Reader сохраняются за соответствующими правообладателями. Лицензии этих компонентов действуют независимо от Условий использования Ba Reader. Предоставленные ими права на копирование, изменение и распространение сохраняют силу.</p>
+      <p>Оригинальные тексты лицензий и уведомлений поставляются с приложением в каталоге <code>notices</code>. В Ba Reader их можно открыть через «О разработчике» → «Тексты лицензий».</p>
+    </section>
+    <section>
+      <h2>Основные компоненты версии 1.2.0</h2>
+      <ul>
+        <li>React и React DOM 19.2.5, Capacitor Core и Capacitor Android 8.3.1 — MIT.</li>
+        <li>JSZip 3.10.1 — для поставки выбрана лицензия MIT.</li>
+        <li>Mammoth 1.12.0 и dingbat-to-unicode 1.0.1 — BSD-2-Clause.</li>
+        <li>rtf.js 3.0.9 и модуль чтения MOBI из Foliate JS — MIT.</li>
+        <li>PDF.js 6.5.438 — Apache-2.0. У вложенных ресурсов PDF.js есть отдельные уведомления.</li>
+        <li>djvu-rs 0.46.0 (WebAssembly) — MIT. Уведомления о встроенных зависимостях приведены в файле <code>notices/vendor/djvu-rs/THIRD_PARTY_NOTICES</code>.</li>
+        <li>Marck Script и Liberation Sans 2.1.5 — SIL Open Font License 1.1.</li>
+      </ul>
+      <p>Уведомления для косвенных зависимостей и компонентов Android включены в каталог <code>notices</code> соответствующего выпуска.</p>
+    </section>
+    <section>
+      <h2>Инструменты разработки</h2>
+      <p>При разработке использовались ChatGPT и Codex. DeepSeek использовался только для консультаций. Эти сервисы не входят в Ba Reader как встроенные компоненты, и приложение не отправляет им файлы читателей.</p>
+      <p>© 2026 Алексеев Денис Александрович (Den Alex). Права третьих лиц сохраняются.</p>
+    </section>
+  </main>
+</body>
+</html>
